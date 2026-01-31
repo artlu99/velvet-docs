@@ -1,0 +1,7 @@
+{
+  "name": "velvet-docs",
+  "compatibility_date": "2026-01-30",
+  "assets": {
+    "directory": "./site"
+  }
+}
